@@ -1,6 +1,6 @@
 # Kars Asset Pack
 
-Eleven free, unofficial fan miniatures for Foundry Virtual Tabletop 14. Each GLB contains a static pose and embedded textures. The module includes no actor data or rules.
+29 free, unofficial fan miniatures for Foundry Virtual Tabletop 14. Each GLB contains a static pose and embedded textures. The module includes no actor data or rules.
 
 ## Select a miniature
 
@@ -8,25 +8,56 @@ Eleven free, unofficial fan miniatures for Foundry Virtual Tabletop 14. Each GLB
 2. Enable the pack and [Kars 3D Support](https://github.com/AlexSerbul/Kars_3D_Support) in your world.
 3. Open the token's Appearance settings, choose Select Model, browse to one of the files below and save.
 
-| Miniature | Class | Model path |
-|---|---|---|
-| Valeros | Fighter | `modules/kars-asset-pack/minis/iconics/Valeros.glb` |
-| Merisiel | Rogue | `modules/kars-asset-pack/minis/iconics/Merisiel.glb` |
-| Ezren | Wizard | `modules/kars-asset-pack/minis/iconics/Ezren.glb` |
-| Kyra | Cleric | `modules/kars-asset-pack/minis/iconics/Kyra.glb` |
-| Goblin | Goblin fighter | `modules/kars-asset-pack/minis/goblins/Goblin.glb` |
-| Viper | Goblin skirmisher | `modules/kars-asset-pack/minis/goblins/Viper.glb` |
-| Bulwark | Goblin defender | `modules/kars-asset-pack/minis/goblins/Bulwark.glb` |
-| Nettle | Goblin archer | `modules/kars-asset-pack/minis/goblins/Nettle.glb` |
-| Forest Troll | Monster | `modules/kars-asset-pack/minis/monsters/ForestTroll.glb` |
-| Manticore | Monster | `modules/kars-asset-pack/minis/monsters/Manticore.glb` |
-| Invidiak | Monster | `modules/kars-asset-pack/minis/monsters/Invidiak.glb` |
+## Random placement
 
-Existing Iconic asset IDs still work. For tokens using the old individual PC file paths, reselect the corresponding file under minis/iconics after updating. With folder selection enabled in 3D Support, choose modules/kars-asset-pack/minis/goblins/ for a random goblin on placement.
+In the prototype token’s model picker select a folder. Each placement selects one of its direct GLBs, then keeps the choice on that token. Select a file instead for a fixed appearance.
+
+| Group | Models | Folder |
+|---|---:|---|
+| Human Commoners | 16 | `modules/kars-asset-pack/minis/human/commoners/` |
+| Goblin Warriors | 4 | `modules/kars-asset-pack/minis/goblin/warriors/` |
+
+The Barkeep and Goblin Chief are individual selections, outside both pools. The empty-handed Innkeeper belongs to the commoner pool. Existing warrior paths and folder assignments under `minis/goblins/` remain available for compatibility. These copies are excluded from the catalog.
+
+## Individual models and variants
+
+All paths below are relative to `modules/kars-asset-pack/`.
+
+| Category | Miniature | Model |
+|---|---|---|
+| Human | Barkeep | `minis/human/Barkeep.glb` |
+| Goblin | Goblin Chief | `minis/goblin/GoblinChief.glb` |
+| Iconics | Ezren | `minis/iconics/Ezren.glb` |
+| Iconics | Kyra | `minis/iconics/Kyra.glb` |
+| Iconics | Merisiel | `minis/iconics/Merisiel.glb` |
+| Iconics | Valeros | `minis/iconics/Valeros.glb` |
+| Monsters | Forest Troll | `minis/monsters/ForestTroll.glb` |
+| Monsters | Invidiak | `minis/monsters/Invidiak.glb` |
+| Monsters | Manticore | `minis/monsters/Manticore.glb` |
+| Human Commoners | Baker | `minis/human/commoners/Baker.glb` |
+| Human Commoners | Carter | `minis/human/commoners/Carter.glb` |
+| Human Commoners | Cooper | `minis/human/commoners/Cooper.glb` |
+| Human Commoners | Farmer | `minis/human/commoners/Farmer.glb` |
+| Human Commoners | Fisher | `minis/human/commoners/Fisher.glb` |
+| Human Commoners | Gardener | `minis/human/commoners/Gardener.glb` |
+| Human Commoners | Herbalist | `minis/human/commoners/Herbalist.glb` |
+| Human Commoners | Innkeeper | `minis/human/commoners/Innkeeper.glb` |
+| Human Commoners | Miller | `minis/human/commoners/Miller.glb` |
+| Human Commoners | Porter | `minis/human/commoners/Porter.glb` |
+| Human Commoners | Potter | `minis/human/commoners/Potter.glb` |
+| Human Commoners | Scribe | `minis/human/commoners/Scribe.glb` |
+| Human Commoners | Seamstress | `minis/human/commoners/Seamstress.glb` |
+| Human Commoners | Smith | `minis/human/commoners/Smith.glb` |
+| Human Commoners | Tailor | `minis/human/commoners/Tailor.glb` |
+| Human Commoners | Weaver | `minis/human/commoners/Weaver.glb` |
+| Goblin Warriors | Bulwark | `minis/goblin/warriors/Bulwark.glb` |
+| Goblin Warriors | Goblin | `minis/goblin/warriors/Goblin.glb` |
+| Goblin Warriors | Nettle | `minis/goblin/warriors/Nettle.glb` |
+| Goblin Warriors | Viper | `minis/goblin/warriors/Viper.glb` |
 
 ## Goblin scale
 
-With Kars 3D Support 0.4.28 or later, all four goblins share a height reference and stand centered between their boots. Viper stays low in a crouch. Older versions ignore the extra placement data.
+With Kars 3D Support 0.4.28 or later, all four warriors share a height reference and stand centered between their boots. Viper stays low in a crouch. Older versions ignore the extra placement data.
 
 ## Invidiak
 
