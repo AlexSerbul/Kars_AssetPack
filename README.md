@@ -1,6 +1,6 @@
 # Kars Asset Pack
 
-Eight free, unofficial fan miniatures for Foundry Virtual Tabletop 14. Each GLB contains a static pose and embedded textures. The module includes no actor data or rules.
+Eleven free, unofficial fan miniatures for Foundry Virtual Tabletop 14. Each GLB contains a static pose and embedded textures. The module includes no actor data or rules.
 
 ## Select a miniature
 
@@ -18,12 +18,19 @@ Eight free, unofficial fan miniatures for Foundry Virtual Tabletop 14. Each GLB 
 | Viper | Goblin skirmisher | `modules/kars-asset-pack/minis/goblins/Viper.glb` |
 | Bulwark | Goblin defender | `modules/kars-asset-pack/minis/goblins/Bulwark.glb` |
 | Nettle | Goblin archer | `modules/kars-asset-pack/minis/goblins/Nettle.glb` |
+| Forest Troll | Monster | `modules/kars-asset-pack/minis/monsters/ForestTroll.glb` |
+| Manticore | Monster | `modules/kars-asset-pack/minis/monsters/Manticore.glb` |
+| Invidiak | Monster | `modules/kars-asset-pack/minis/monsters/Invidiak.glb` |
 
 Existing Iconic asset IDs still work. For tokens using the old individual PC file paths, reselect the corresponding file under minis/iconics after updating. With folder selection enabled in 3D Support, choose modules/kars-asset-pack/minis/goblins/ for a random goblin on placement.
 
 ## Goblin scale
 
 With Kars 3D Support 0.4.28 or later, all four goblins share a height reference and stand centered between their boots. Viper stays low in a crouch. Older versions ignore the extra placement data.
+
+## Invidiak
+
+Use 3D Support 0.4.30 or newer to see the animated shadow wisps and violet sparks. Earlier versions display the static miniature.
 
 ## Credits and contact
 

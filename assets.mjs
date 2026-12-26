@@ -18,7 +18,13 @@ Hooks.once('ready', () => {
       'goblin-bulwark': 'minis/goblins/Bulwark.glb',
       'goblin-bulwark-idle': 'minis/goblins/Bulwark.glb',
       'goblin-nettle': 'minis/goblins/Nettle.glb',
-      'goblin-nettle-idle': 'minis/goblins/Nettle.glb'
+      'goblin-nettle-idle': 'minis/goblins/Nettle.glb',
+      'forest-troll': 'minis/monsters/ForestTroll.glb',
+      'forest-troll-idle': 'minis/monsters/ForestTroll.glb',
+      'manticore': 'minis/monsters/Manticore.glb',
+      'manticore-idle': 'minis/monsters/Manticore.glb',
+      'invidiak': 'minis/monsters/Invidiak.glb',
+      'invidiak-idle': 'minis/monsters/Invidiak.glb'
     })
   }, 0)
 })
