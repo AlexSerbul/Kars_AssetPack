@@ -21,6 +21,10 @@ Eight free, unofficial fan miniatures for Foundry Virtual Tabletop 14. Each GLB 
 
 Existing Iconic asset IDs still work. For tokens using the old individual PC file paths, reselect the corresponding file under minis/iconics after updating. With folder selection enabled in 3D Support, choose modules/kars-asset-pack/minis/goblins/ for a random goblin on placement.
 
+## Goblin scale
+
+With Kars 3D Support 0.4.28 or later, all four goblins share a height reference and stand centered between their boots. Viper stays low in a crouch. Older versions ignore the extra placement data.
+
 ## Credits and contact
 
 Valeros, Merisiel, Ezren, Kyra and Pathfinder © Paizo Inc. Character art references include work by Wayne Reynolds and Anthony Star. These independent 3D interpretations were created with AI-assisted modeling and painting. Contact the maintainer through [project issues](https://github.com/AlexSerbul/Kars_AssetPack/issues).
