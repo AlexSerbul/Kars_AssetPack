@@ -3,14 +3,22 @@ Hooks.once('ready', () => {
   setTimeout(() => {
     const api = game.modules.get('kars-3d-support')?.api
     api?.registerAssets?.('kars-asset-pack', {
-      'valeros': 'minis/valeros/Valeros.glb',
-      'valeros-idle': 'minis/valeros/Valeros.glb',
-      'merisiel': 'minis/merisiel/Merisiel.glb',
-      'merisiel-idle': 'minis/merisiel/Merisiel.glb',
-      'ezren': 'minis/ezren/Ezren.glb',
-      'ezren-idle': 'minis/ezren/Ezren.glb',
-      'kyra': 'minis/kyra/Kyra.glb',
-      'kyra-idle': 'minis/kyra/Kyra.glb'
+      'valeros': 'minis/iconics/Valeros.glb',
+      'valeros-idle': 'minis/iconics/Valeros.glb',
+      'merisiel': 'minis/iconics/Merisiel.glb',
+      'merisiel-idle': 'minis/iconics/Merisiel.glb',
+      'ezren': 'minis/iconics/Ezren.glb',
+      'ezren-idle': 'minis/iconics/Ezren.glb',
+      'kyra': 'minis/iconics/Kyra.glb',
+      'kyra-idle': 'minis/iconics/Kyra.glb',
+      'goblin': 'minis/goblins/Goblin.glb',
+      'goblin-idle': 'minis/goblins/Goblin.glb',
+      'goblin-viper': 'minis/goblins/Viper.glb',
+      'goblin-viper-idle': 'minis/goblins/Viper.glb',
+      'goblin-bulwark': 'minis/goblins/Bulwark.glb',
+      'goblin-bulwark-idle': 'minis/goblins/Bulwark.glb',
+      'goblin-nettle': 'minis/goblins/Nettle.glb',
+      'goblin-nettle-idle': 'minis/goblins/Nettle.glb'
     })
   }, 0)
 })

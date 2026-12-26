@@ -1,6 +1,6 @@
 # Kars Asset Pack
 
-Four free, unofficial fan miniatures for Foundry Virtual Tabletop 14. Each GLB contains a static pose and embedded textures. The module includes no actor data or rules.
+Eight free, unofficial fan miniatures for Foundry Virtual Tabletop 14. Each GLB contains a static pose and embedded textures. The module includes no actor data or rules.
 
 ## Select a miniature
 
@@ -10,10 +10,16 @@ Four free, unofficial fan miniatures for Foundry Virtual Tabletop 14. Each GLB c
 
 | Miniature | Class | Model path |
 |---|---|---|
-| Valeros | Fighter | `modules/kars-asset-pack/minis/valeros/Valeros.glb` |
-| Merisiel | Rogue | `modules/kars-asset-pack/minis/merisiel/Merisiel.glb` |
-| Ezren | Wizard | `modules/kars-asset-pack/minis/ezren/Ezren.glb` |
-| Kyra | Cleric | `modules/kars-asset-pack/minis/kyra/Kyra.glb` |
+| Valeros | Fighter | `modules/kars-asset-pack/minis/iconics/Valeros.glb` |
+| Merisiel | Rogue | `modules/kars-asset-pack/minis/iconics/Merisiel.glb` |
+| Ezren | Wizard | `modules/kars-asset-pack/minis/iconics/Ezren.glb` |
+| Kyra | Cleric | `modules/kars-asset-pack/minis/iconics/Kyra.glb` |
+| Goblin | Goblin fighter | `modules/kars-asset-pack/minis/goblins/Goblin.glb` |
+| Viper | Goblin skirmisher | `modules/kars-asset-pack/minis/goblins/Viper.glb` |
+| Bulwark | Goblin defender | `modules/kars-asset-pack/minis/goblins/Bulwark.glb` |
+| Nettle | Goblin archer | `modules/kars-asset-pack/minis/goblins/Nettle.glb` |
+
+Existing Iconic asset IDs still work. For tokens using the old individual PC file paths, reselect the corresponding file under minis/iconics after updating. With folder selection enabled in 3D Support, choose modules/kars-asset-pack/minis/goblins/ for a random goblin on placement.
 
 ## Credits and contact
 
