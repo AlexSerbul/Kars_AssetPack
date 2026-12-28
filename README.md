@@ -55,6 +55,10 @@ All paths below are relative to `modules/kars-asset-pack/`.
 | Goblin Warriors | Nettle | `minis/goblin/warriors/Nettle.glb` |
 | Goblin Warriors | Viper | `minis/goblin/warriors/Viper.glb` |
 
+## Model updates in 0.1.7
+
+This revision updates all 29 models. Check custom texture overrides against the new UV layouts, or clear the override to use embedded paint. Use Kars 3D Support 0.4.45 or newer for shared character scaling.
+
 ## Goblin scale
 
 With Kars 3D Support 0.4.28 or later, all four warriors share a height reference and stand centered between their boots. Viper stays low in a crouch. Older versions ignore the extra placement data.
